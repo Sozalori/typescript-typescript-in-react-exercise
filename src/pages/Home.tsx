@@ -1,10 +1,12 @@
 import { useNavigate } from "react-router-dom";
 
 // TODO1: กำหนด Type สำหรับ prop 'name'
+type HomeProps = {
+  name: string;
+};
 
-const Home = ({ name }) => {
-  const navigate = useNavigate();
-
+const Home = ({ name }: HomeProps) => {
+const navigate = useNavigate();
   return (
     <div className="flex flex-col items-center justify-center min-h-screen">
       <h1 className="text-3xl font-bold mb-6">Welcome, {name}!</h1>
